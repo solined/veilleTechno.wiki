@@ -20,5 +20,5 @@ Table des matières
 > * [Kubeflow : Kubernetes pour le Machine Learning](https://www.lebigdata.fr/kubernetes-definition#Kubeflow_Kubernetes_pour_le_Machine_Learning)
 > * Kubernetes : qu’est-ce que c’est ?
 
-# [vidéo](https://youtu.be/NChhdOZV4sY)
+# [source vidéo](https://youtu.be/NChhdOZV4sY)
 
