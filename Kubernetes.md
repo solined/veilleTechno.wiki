@@ -21,3 +21,4 @@ Table des matières
 > * Kubernetes : qu’est-ce que c’est ?
 
 # [https://youtu.be/NChhdOZV4sY](https://youtu.be/NChhdOZV4sY)
+# [vidéo](https://github.com/solined/veilleTechno/wiki/vid%C3%A9o)
