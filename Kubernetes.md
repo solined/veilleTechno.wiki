@@ -22,5 +22,3 @@ Table des matières
 
 # [vidéo](https://youtu.be/NChhdOZV4sY)
 
-
-# [vidéo](https://github.com/solined/veilleTechno/wiki/vid%C3%A9o)
