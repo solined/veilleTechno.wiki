@@ -1,5 +1,7 @@
-Kubernetes est une plateforme open source d’orchestration de containers créé par Google.
-Découvrez son utilité, son fonctionnement, ainsi que ses différences avec Docker.
+# Tout savoir sur la plateforme d’orchestration de containers
+
+**Kubernetes est une plateforme open source d’orchestration de containers créé par Google.**
+**Découvrez son utilité, son fonctionnement, ainsi que ses différences avec Docker.**
 
 Les containers sont une méthode de [virtualisation de système d’exploitation](https://www.lebigdata.fr/vdi-virtual-desktop-infrastructure) permettant de lancer une application et ses dépendances à travers un ensemble de processus isolés du reste du système. Cette méthode permet d’assurer le déploiement rapide et stable des applications dans n’importe quel environnement informatique.
 
