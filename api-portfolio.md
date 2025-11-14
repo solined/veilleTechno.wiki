@@ -1,7 +1,3 @@
-## Versions
-- [V1 Minimaliste](API-Portfolio-–-V1-Minimaliste)
-- V2 …
-
 ## 🚀 Pour exécuter :
 
 1. Copie ce script dans ton terminal.
@@ -15,3 +11,6 @@
 
 [text](https://github.com/solined/veilleTechno/tree/main/api-portfolio)
 
+## Versions
+- [V1 Minimaliste](API-Portfolio-–-V1-Minimaliste)
+- V2 …
